@@ -7,6 +7,7 @@ namespace CleanArch.Domain.Interfaces
 {
     public interface ICourseRepository
     {
+        //get list of couses from database
         IEnumerable<Course> GetCourses();
     }
 }

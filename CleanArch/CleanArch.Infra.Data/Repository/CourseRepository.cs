@@ -11,7 +11,7 @@ namespace CleanArch.Infra.Data.Repository
     {
         private UniversityDBContext _ctx;
 
-        public CourseRepository(UniversityDBContext ctx)
+        public CourseRepository(UniversityDBContext ctx) // constructor
         {
             _ctx = ctx;
         }
